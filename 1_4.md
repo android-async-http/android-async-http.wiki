@@ -1,0 +1,1 @@
+**Version of library built against Android stock version of HttpClient, which is Google fork of HttpClient 3.X**
