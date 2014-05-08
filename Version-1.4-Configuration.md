@@ -3,13 +3,13 @@
 <dependency>
 	<groupId>com.loopj.android</groupId>
 	<artifactId>android-async-http</artifactId>
-	<version>{version}</version>
+	<version>{library-version}</version>
 </dependency>
 ```
 
 **Gradle configuration**
 
-`'com.loopj.android:android-async-http:{version}'`
+`'com.loopj.android:android-async-http:{library-version}'`
 
 **Maven - Release versions**
 
