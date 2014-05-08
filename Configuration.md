@@ -1,3 +1,5 @@
+**See ["Choosing version of library"](https://github.com/loopj/android-async-http/wiki) section on WIKI**
+
 **Maven POM configuation**
 ```
 <dependency>
