@@ -1,37 +1,25 @@
-Library has currently three separate versions, that you can use
+## Android Asynchronous Http Client
 
-## **1.4** branch 
+**Overview**
 
-Version of library built against Android stock version of HttpClient, which is Google fork of HttpClient 3.X
+An asynchronous callback-based Http client for Android built on top of Apache’s HttpClient libraries. All requests can be made outside of your app’s main UI thread, but any callback logic will be executed on the same thread as the callback was created using Android’s Handler message passing.
 
-### Stable 1.4.4
-**Gradle:** `'com.loopj.android:android-async-http:1.4.4'`  
-**Maven:** 
-```
-<dependency>
-	<groupId>com.loopj.android</groupId>
-	<artifactId>android-async-http</artifactId>
-	<version>1.4.4</version>
-</dependency>
-```
-**Maven URL:** [http://repo1.maven.org/maven2/](http://repo1.maven.org/maven2/)
-### Development 1.4.5
-**Gradle:** `'com.loopj.android:android-async-http:1.4.5-SNAPSHOT'`  
-**Maven:** 
-```
-<dependency>
-	<groupId>com.loopj.android</groupId>
-	<artifactId>android-async-http</artifactId>
-	<version>1.4.5-SNAPSHOT</version>
-</dependency>
-```
-**Maven URL:** [https://oss.sonatype.org/content/repositories/snapshots/](https://oss.sonatype.org/content/repositories/snapshots/)
-****
-## **1.5** branch
+**Choosing version of library**  
 
-Version of library built against Android port of [**HttpClient 4.3.3**](https://hc.apache.org/httpcomponents-client-4.3.x/android-port.html) (as provided from Apache HttpComponents team recently)
+Library is currently provided/developed in three separate branches, where each has it's own specific features
 
-****
-## **2.0** branch
+* [Version 1.4](Version-1.4)
+  * Using stock [Android HttpClient](https://developer.android.com/reference/org/apache/http/client/HttpClient.html) (based on **Apache HttpClient 3.X**)
+  * Latest **stable** version: **1.4.4**
+  * Latest **development** version: **1.4.5**
+* [Version 1.5](Version-1.5)
+  * Using [**Apache HttpClient 4.3.3**](hc.apache.org/httpcomponents-client-4.3.x/android-port.html) port for Android
+  * Latest **development** version: **1.5.0**
+* [Version 2.0](Version-2.0)
+  * Using **OkHttp library**, which relies on [HttpURLConnection](https://developer.android.com/reference/java/net/HttpURLConnection.html)
+  * Latest **development** version: **2.0.0**
 
-Version of library built against **OkHttp** library, which uses [HttpURLConnection](https://developer.android.com/reference/java/net/HttpURLConnection.html) for each request
+**Reporting Bugs or Feature Requests**
+
+Please report any bugs or feature requests on the github issues page for this project here:  
+[https://github.com/loopj/android-async-http/issues](https://github.com/loopj/android-async-http/issues)
