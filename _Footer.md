@@ -1,2 +1,2 @@
-The Android Asynchronous Http Client is released under the Android-friendly Apache License, Version 2.0.  
+The Android Asynchronous Http Client is released under the **Apache License**, Version 2.0.  
 Read the full license here: [http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)
