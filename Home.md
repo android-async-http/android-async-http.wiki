@@ -13,7 +13,7 @@ Library is currently provided/developed in three separate branches, where each h
   * Latest **stable** version: **1.4.4**
   * Latest **development** version: **1.4.5**
 * [Version 1.5](Version-1.5)
-  * Using [**Apache HttpClient 4.3.3**](hc.apache.org/httpcomponents-client-4.3.x/android-port.html) port for Android
+  * Using **Apache HttpClient 4.3.3** [port for Android](hc.apache.org/httpcomponents-client-4.3.x/android-port.html)
   * Latest **development** version: **1.5.0**
 * [Version 2.0](Version-2.0)
   * Using **OkHttp library**, which relies on [HttpURLConnection](https://developer.android.com/reference/java/net/HttpURLConnection.html)
