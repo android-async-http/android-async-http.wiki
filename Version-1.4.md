@@ -1,1 +1,19 @@
-**Version of library built against Android stock version of HttpClient, which is Google fork of HttpClient 3.X**
+**Introduction**
+
+Version 1.4 is built on top of Android stock version of HttpClient, which is Google fork of HttpClient 3.X  
+This means some advanced functions of protocol (such as `HTTP PATCH` or some auth methods such as `NTLM` or `SPNEGO`) are not available, due to limitations of underlying HttpClient implementation.
+
+**Versions**
+
+Stable, all problems are known: **1.4.4**  
+Unstable, with known limitations and fixes from 1.4.4: **1.4.5-SNAPSHOT**
+
+**Features since 1.4.4**
+
+  * Overpassing self-signed SSL certificates with [`MySSLSocketFactory`](https://github.com/loopj/android-async-http/blob/1.4.4/library/src/com/loopj/android/http/MySSLSocketFactory.java) implementation
+  * Response Handlers
+    * Receiving response to given `File` using [`FileAsyncHttpResponseHandler`](https://github.com/loopj/android-async-http/blob/1.4.4/library/src/com/loopj/android/http/FileAsyncHttpResponseHandler.java)
+    * Receiving JSON data, deserialized using Android JSON implementation, [`JsonHttpResponseHandler`](https://github.com/loopj/android-async-http/blob/1.4.4/library/src/com/loopj/android/http/JsonHttpResponseHandler.java)
+    * Providing custom JSON deserialization library using [`BaseJsonHttpResponseHandler`](https://github.com/loopj/android-async-http/blob/1.4.4/library/src/com/loopj/android/http/BaseJsonHttpResponseHandler.java)
+    * Providing your own variant of `AsyncHttpResponseHandler` by implementing interface [`ResponseHandlerInterface`](https://github.com/loopj/android-async-http/blob/1.4.4/library/src/com/loopj/android/http/ResponseHandlerInterface.java)
+    * Receiving binary data (such as images or encrypted blobs) using [`BinaryHttpResponseHandler`](https://github.com/loopj/android-async-http/blob/1.4.4/library/src/com/loopj/android/http/BinaryHttpResponseHandler.java)
