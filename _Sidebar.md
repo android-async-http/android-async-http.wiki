@@ -1,15 +1,15 @@
-* [Home](Home.md)
-  * [1.4](1_4.md)
+* [Home](Home)
+  * [1.4](Version-1.4)
     * Configuration
     * Introduction
     * Advanced
     * Examples
-  * [1.5](1_5.md)
+  * [1.5](Version-1.5)
     * Configuration
     * Introduction
     * Advanced
     * Examples
-  * [2.0](2_0.md)
+  * [2.0](Version-2.0)
     * Configuration
     * Introduction
     * Advanced
