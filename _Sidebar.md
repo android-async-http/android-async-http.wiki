@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Dependency configuration](Configuration)
+* [Adding library to project](Configuration)
 * [**1.4 (stable)**](Version-1.4)
   * [Introduction](Version-1.4-Introduction)
   * [Advanced](Version-1.4-Advanced)
