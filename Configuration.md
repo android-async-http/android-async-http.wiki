@@ -1,17 +1,57 @@
 **See ["Choosing version of library"](https://github.com/loopj/android-async-http/wiki) section on WIKI**
 
-**Maven POM configuation**
+**Maven POM configuation**  
+Add repository:
+```xml
+<project>
+  ...
+  <repositories>
+    <repository>
+      <id>android-async-http-repository</id>
+      // for releases
+      <url>http://repo1.maven.org/maven2/</url>
+      // for development/snapshot versions
+      <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
+    </repository>
+  </repositories>
+  ...
+</project>
 ```
-<dependency>
-	<groupId>com.loopj.android</groupId>
-	<artifactId>android-async-http</artifactId>
-	<version>{library-version}</version>
-</dependency>
+Add dependency:
+```xml
+<dependencies>
+  ...
+  <dependency>
+    <groupId>com.loopj.android</groupId>
+    <artifactId>android-async-http</artifactId>
+    <version>{library-version}</version>
+  </dependency>
+  ...
+</dependencies>
 ```
 
-**Gradle configuration**
-
-`'com.loopj.android:android-async-http:{library-version}'`
+**Gradle configuration**  
+Add repository:
+```groovy
+repositories {
+  ...
+  // for releases
+  mavenCentral()
+  // for development snapshots
+  maven {
+    url 'https://oss.sonatype.org/content/repositories/snapshots/'
+  }
+  ...
+}
+```
+Add dependency:
+```groovy
+dependencies {
+  ...
+  'com.loopj.android:android-async-http:{library-version}'
+  ...
+}
+```
 
 **Maven - Release versions**
 
