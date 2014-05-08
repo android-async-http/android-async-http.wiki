@@ -17,3 +17,12 @@ Unstable, with known limitations and fixes from 1.4.4: **1.4.5-SNAPSHOT**
     * Providing custom JSON deserialization library using [`BaseJsonHttpResponseHandler`](https://github.com/loopj/android-async-http/blob/1.4.4/library/src/com/loopj/android/http/BaseJsonHttpResponseHandler.java)
     * Providing your own variant of `AsyncHttpResponseHandler` by implementing interface [`ResponseHandlerInterface`](https://github.com/loopj/android-async-http/blob/1.4.4/library/src/com/loopj/android/http/ResponseHandlerInterface.java)
     * Receiving binary data (such as images or encrypted blobs) using [`BinaryHttpResponseHandler`](https://github.com/loopj/android-async-http/blob/1.4.4/library/src/com/loopj/android/http/BinaryHttpResponseHandler.java)
+
+**Features since 1.4.5**
+
+  * Response Handlers
+    * Receiving progress of upload and download (see [`ResponseHandlerInterface#sendProgressMessage`](https://github.com/loopj/android-async-http/blob/master/library/src/main/java/com/loopj/android/http/ResponseHandlerInterface.java#L38))
+    * Processing partially received data using [`DataAsyncHttpResponseHandler`](https://github.com/loopj/android-async-http/blob/master/library/src/main/java/com/loopj/android/http/DataAsyncHttpResponseHandler.java)
+  * Preemtive HTTP BASIC authentication (see [`DataAsyncHttpResponseHandler`](https://github.com/loopj/android-async-http/blob/master/library/src/main/java/com/loopj/android/http/DataAsyncHttpResponseHandler.java))
+  * Correctly processing 301 and 302 redirects (see [`MyRedirectHandler`](https://github.com/loopj/android-async-http/blob/master/library/src/main/java/com/loopj/android/http/MyRedirectHandler.java))
+  * Creating JSON objects and streaming them using provided HttpEntity subclass [`JsonStreamerEntity`](https://github.com/loopj/android-async-http/blob/master/library/src/main/java/com/loopj/android/http/JsonStreamerEntity.java)
