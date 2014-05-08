@@ -8,6 +8,11 @@ This means some advanced functions of protocol (such as `HTTP PATCH` or some aut
 Stable, all problems are known: **1.4.4**  
 Unstable, with known limitations and fixes from 1.4.4: **1.4.5-SNAPSHOT**
 
+**Tracking issues**  
+
+* Current **1.4.5**: https://github.com/loopj/android-async-http/issues?milestone=2&state=open
+* Next **1.4.6**: https://github.com/loopj/android-async-http/issues?milestone=4&state=open
+
 **Features since 1.4.4**
 
   * Overpassing self-signed SSL certificates with [`MySSLSocketFactory`](https://github.com/loopj/android-async-http/blob/1.4.4/library/src/com/loopj/android/http/MySSLSocketFactory.java) implementation
