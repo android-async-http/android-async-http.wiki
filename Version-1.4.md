@@ -1,7 +1,6 @@
 **Introduction**
 
-Version 1.4 is built on top of Android stock version of HttpClient, which is Google fork of HttpClient 3.X  
-This means some advanced functions of protocol (such as `HTTP PATCH` or some auth methods such as `NTLM` or `SPNEGO`) are not available, due to limitations of underlying HttpClient implementation.
+Version 1.4 is built on top of Android stock version of HttpClient, which is Google's fork of HttpClient 3.x. This means that some advanced functions of the protocol (ex. `HTTP PATCH` or some AUTH methods such as `NTLM` or `SPNEGO`) are unavailable due to limitations of the underlying HttpClient implementation.
 
 **Versions**
 
