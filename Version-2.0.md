@@ -1,1 +1,1 @@
-**Version of the library built against OkHttp library, which uses [HttpURLConnection](https://developer.android.com/reference/java/net/HttpURLConnection.html) for each request**
+**Version of the library built against [OkClient](https://github.com/square/okhttp) library, which uses [HttpURLConnection](https://developer.android.com/reference/java/net/HttpURLConnection.html) for each request**
