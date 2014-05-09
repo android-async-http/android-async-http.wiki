@@ -2,11 +2,11 @@
 
 **Overview**
 
-An asynchronous callback-based Http client for Android built on top of Apache’s HttpClient libraries. All requests can be made outside of your app’s main UI thread, but any callback logic will be executed on the same thread as the callback was created using Android’s Handler message passing.
+An asynchronous, callback-based HTTP client for Android built on top of Apache’s HttpClient libraries. By default, requests are dispatched using a thread (not the app’s UI thread) and callback logic is executed on the same callback thread (using Android's Handler mechanism).
 
-**Choosing version of library**  
+**Choosing version of library**
 
-Library is currently provided/developed in three separate branches, where each has it's own specific features
+The library is currently developed in three separate branches, each with it's own specific features:
 
 * [Version 1.4](Version-1.4)
   * Using stock [Android HttpClient](https://developer.android.com/reference/org/apache/http/client/HttpClient.html) (based on **Apache HttpClient 3.X**)
