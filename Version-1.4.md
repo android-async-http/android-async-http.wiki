@@ -5,7 +5,7 @@ Version 1.4 is built on top of Android stock version of HttpClient, which is Goo
 **Versions**
 
 Stable, all problems are known: **1.4.4**  
-Unstable, with known limitations and fixes from 1.4.4: **1.4.5-SNAPSHOT**
+Unstable, with known limitations and fixes from 1.4.4: **1.4.5-SNAPSHOT** (Compiled jar is available from [here](https://oss.sonatype.org/content/repositories/snapshots/com/loopj/android/android-async-http/1.4.5-SNAPSHOT/))
 
 **Tracking issues**  
 
