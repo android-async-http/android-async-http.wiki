@@ -4,7 +4,7 @@
   * [Introduction](Version-1.4-Introduction)
   * [Advanced](Version-1.4-Advanced)
   * [Examples](Version-1.4-Examples)
-  * [Known Issues](Version-1.4-KnownIssues)
+  * [Known Issues](Version-1.4-Known-Issues)
 * [**1.5 (testing)**](Version-1.5)
   * [Introduction](Version-1.5-Introduction)
   * [Advanced](Version-1.5-Advanced)
