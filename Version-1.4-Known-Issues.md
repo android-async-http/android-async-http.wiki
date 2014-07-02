@@ -1,3 +1,3 @@
-  - `org.apache.http.NoHttpResponseException`
+  - `org.apache.http.NoHttpResponseException` on **Android 2.X**
     - If you suffer from this exception, it is recommended to disable `KeepAlive` feature of HttpClient
     - Like this `System.setProperty("http.keepAlive", "false");`, once before sending first request 
