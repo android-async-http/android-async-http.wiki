@@ -1,0 +1,3 @@
+  - `org.apache.http.NoHttpResponseException`
+    - If you suffer from this exception, it is recommended to disable `KeepAlive` feature of HttpClient
+    - Like this `System.setProperty("http.keepAlive", "false");`, once before sending first request 
