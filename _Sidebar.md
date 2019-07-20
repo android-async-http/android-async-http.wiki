@@ -9,7 +9,3 @@
   * [Introduction](Version-1.5-Introduction)
   * [Advanced](Version-1.5-Advanced)
   * [Examples](Version-1.5-Examples)
-* [**2.0 (unstable)**](Version-2.0)
-  * [Introduction](Version-2.0-Introduction)
-  * [Advanced](Version-2.0-Advanced)
-  * [Examples](Version-2.0-Examples)
