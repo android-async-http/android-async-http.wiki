@@ -9,15 +9,10 @@ An asynchronous, callback-based HTTP client for Android built on top of Apacheâ€
 The library is currently developed in three separate branches, each with it's own specific features:
 
 * [Version 1.4](Version-1.4)
-  * Using stock [Android HttpClient](https://developer.android.com/reference/org/apache/http/client/HttpClient.html) (based on **Apache HttpClient 3.X**)
-  * Latest **stable** version: **1.4.4**
-  * Latest **development** version: **1.4.5**
+  * Latest **stable** version: **1.4.10**
+  * Latest **development** version: **1.4.11-SNAPSHOT**
 * [Version 1.5](Version-1.5)
-  * Using **Apache HttpClient 4.3.3** [port for Android](hc.apache.org/httpcomponents-client-4.3.x/android-port.html)
-  * Latest **development** version: **1.5.0**
-* [~~Version 2.0~~](Version-2.0)
-  * ~~Using **OkHttp library**, which relies on~~ [~~HttpURLConnection~~](https://developer.android.com/reference/java/net/HttpURLConnection.html)
-  * ~~Latest **development** version: **2.0.0**~~
+  * Latest **development** version: **1.5.0-SNAPSHOT**
 
 **Reporting Bugs or Feature Requests**
 
