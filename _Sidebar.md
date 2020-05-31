@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Adding library to project](Configuration)
+* [Proguard Rules](proguard-rules)
 * [**1.4 (stable)**](Version-1.4)
   * [Introduction](Version-1.4-Introduction)
   * [Advanced](Version-1.4-Advanced)
