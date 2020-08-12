@@ -1,6 +1,7 @@
 * [Home](Home)
 * [Adding library to project](Configuration)
 * [Proguard Rules](proguard-rules)
+* [Support SNI on lower android device](https://github.com/android-async-http/android-async-http/wiki/Support-SNI-on-lower-android-device)
 * [**1.4 (stable)**](Version-1.4)
   * [Introduction](Version-1.4-Introduction)
   * [Advanced](Version-1.4-Advanced)
